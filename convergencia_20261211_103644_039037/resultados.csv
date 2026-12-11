@@ -1,0 +1,7 @@
+caso,malla,nx,nym,nyc,q_N_mm,Ec_MPa,estado,error,nelem,nnodos,u_c_mm,RAy_N,RBy_N,sx_m_MPa,sx_c_MPa,log
+CONV_M1,M1,40,6,2,8.0,30000.0,fallo,"RuntimeError: Inicio de MAPDL: Failed to create MAPDL client: [91m[1mUnable to connect to MAPDL gRPC instance at dns:///127.0.0.1:50052.[0m
+Reached either maximum amount of connection attempts (5) or timeout (45 s). The MAPDL process has died PID: 8732.",,,,,,,,CONV_M1.out
+CONV_M2,M2,80,12,4,8.0,30000.0,fallo,"RuntimeError: Inicio de MAPDL: Failed to create MAPDL client: [91m[1mUnable to connect to MAPDL gRPC instance at dns:///127.0.0.1:50052.[0m
+Reached either maximum amount of connection attempts (5) or timeout (45 s). The MAPDL process has died PID: 8732.",,,,,,,,CONV_M2.out
+CONV_M3,M3,160,24,8,8.0,30000.0,fallo,"RuntimeError: Inicio de MAPDL: Failed to create MAPDL client: [91m[1mUnable to connect to MAPDL gRPC instance at dns:///127.0.0.1:50052.[0m
+Reached either maximum amount of connection attempts (5) or timeout (45 s). The MAPDL process has died PID: 8732.",,,,,,,,CONV_M3.out

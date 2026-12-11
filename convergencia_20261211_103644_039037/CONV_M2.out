@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "C:\Users\perez\Downloads\E03_U3_Olivares_Perez\src\estudio.py", line 47, in main
+    raise RuntimeError(f"Inicio de MAPDL: {startup_error}")
+RuntimeError: Inicio de MAPDL: Failed to create MAPDL client: [91m[1mUnable to connect to MAPDL gRPC instance at dns:///127.0.0.1:50052.[0m
+Reached either maximum amount of connection attempts (5) or timeout (45 s). The MAPDL process has died PID: 8732.

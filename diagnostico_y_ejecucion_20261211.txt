@@ -1,0 +1,158 @@
+indows PowerShell 5.1
+Copyright (C) Microsoft Corporation. Todos los derechos reservados.
+
+PS C:\Users\perez\Downloads\E03_U3__Olivares_Perez> $env:MAPDL_EXECUTABLE = "C:\Program Files\ANSYS Inc\ANSYS Student\v261\ansys\bin\winx64\ANSYS261.exe"
+PS C:\Users\perez\Downloads\E03_U3__Olivares_Perez> Test-Path .\.venv\Scripts\python.exe
+False
+PS C:\Users\perez\Downloads\E03_U3__Olivares_Perez> Test-Path "C:\Users\perez\Downloads\E03_U3_Olivares_Perez\.venv\Scripts\python.exe"
+True
+PS C:\Users\perez\Downloads\E03_U3__Olivares_Perez> cd "C:\Users\perez\Downloads\E03_U3_Olivares_Perez"
+PS C:\Users\perez\Downloads\E03_U3_Olivares_Perez> & .\.venv\Scripts\python.exe -c "import os; from ansys.mapdl.core import launch_mapdl; m=launch_mapdl(exec_file=os.environ['MAPDL_EXECUTABLE'], nproc=1, ram=512, additional_switches='-smp -db 128', start_timeout=120); print(m); m.exit()"
+Mapdl
+-----
+PyMAPDL Version:     0.74.1
+Interface:           grpc
+Product:             Ansys Mechanical Enterprise Academic Student
+MAPDL Version:       26.1
+Running on:          localhost
+                     (127.0.0.1)
+PS C:\Users\perez\Downloads\E03_U3_Olivares_Perez> notepad .\src\sesion.py
+PS C:\Users\perez\Downloads\E03_U3_Olivares_Perez> & .\.venv\Scripts\python.exe -m pip freeze | Set-Content -Encoding ASCII requirements-lock.txt
+PS C:\Users\perez\Downloads\E03_U3_Olivares_Perez> & .\.venv\Scripts\python.exe src/correr_estudio.py
+ERROR - pymapdl_global -  __init__ - launch_mapdl - Client creation failed: Unable to connect to MAPDL gRPC instance at dns:///127.0.0.1:50052.
+Reached either maximum amount of connection attempts (5) or timeout (45 s). The MAPDL process has died PID: 16636.
+Traceback (most recent call last):
+  File "C:\Users\perez\Downloads\E03_U3_Olivares_Perez\.venv\Lib\site-packages\ansys\mapdl\core\launcher\__init__.py", line 793, in launch_mapdl
+    return create_grpc_client(config, process_info)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\perez\Downloads\E03_U3_Olivares_Perez\.venv\Lib\site-packages\ansys\mapdl\core\launcher\connection.py", line 101, in create_grpc_client
+    client = MapdlGrpc(
+             ^^^^^^^^^^
+  File "C:\Users\perez\Downloads\E03_U3_Olivares_Perez\.venv\Lib\site-packages\ansys\mapdl\core\mapdl_grpc.py", line 516, in __init__
+    self.reconnect_to_mapdl()
+  File "C:\Users\perez\Downloads\E03_U3_Olivares_Perez\.venv\Lib\site-packages\ansys\mapdl\core\mapdl_grpc.py", line 704, in reconnect_to_mapdl
+    self._connect_to_mapdl(timeout)
+  File "C:\Users\perez\Downloads\E03_U3_Olivares_Perez\.venv\Lib\site-packages\ansys\mapdl\core\mapdl_grpc.py", line 685, in _connect_to_mapdl
+    raise err  # Raise original error if we couldn't catch it in post-mortem analysis
+    ^^^^^^^^^
+  File "C:\Users\perez\Downloads\E03_U3_Olivares_Perez\.venv\Lib\site-packages\ansys\mapdl\core\mapdl_grpc.py", line 678, in _connect_to_mapdl
+    self._multi_connect(timeout=timeout)
+  File "C:\Users\perez\Downloads\E03_U3_Olivares_Perez\.venv\Lib\site-packages\ansys\mapdl\core\mapdl_grpc.py", line 941, in _multi_connect
+    raise MapdlConnectionError(
+ansys.mapdl.core.errors.MapdlConnectionError: Unable to connect to MAPDL gRPC instance at dns:///127.0.0.1:50052.
+Reached either maximum amount of connection attempts (5) or timeout (45 s). The MAPDL process has died PID: 16636.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\perez\Downloads\E03_U3_Olivares_Perez\src\ejecutar_apdl_base.py", line 13, in <module>
+    with sesion_mapdl(run) as mapdl:
+         ^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\ANSYS Inc\ANSYS Student\v261\CEI\apex261\machines\win64\Python-3.12.11\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\perez\Downloads\E03_U3_Olivares_Perez\src\sesion.py", line 17, in sesion_mapdl
+    mapdl = launch_mapdl(**options)
+            ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\perez\Downloads\E03_U3_Olivares_Perez\.venv\Lib\site-packages\ansys\mapdl\core\launcher\__init__.py", line 796, in launch_mapdl
+    raise LaunchError(f"Failed to create MAPDL client: {e}") from e
+ansys.mapdl.core.launcher.errors.LaunchError: Failed to create MAPDL client: Unable to connect to MAPDL gRPC instance at dns:///127.0.0.1:50052.
+Reached either maximum amount of connection attempts (5) or timeout (45 s). The MAPDL process has died PID: 16636.
+ERROR - pymapdl_global -  __init__ - launch_mapdl - Client creation failed: Unable to connect to MAPDL gRPC instance at dns:///127.0.0.1:50052.
+Reached either maximum amount of connection attempts (5) or timeout (45 s). The MAPDL process has died PID: 8732.
+Registros: C:\Users\perez\Downloads\E03_U3_Olivares_Perez\salidas\convergencia_20261211_103644_039037
+3 casos fallaron. No interpretarlos como resultados validos.
+Malla para el barrido: sin justificar
+Sin malla justificada. Revisar salidas/verificacion.csv y los registros del último intento.
+PS C:\Users\perez\Downloads\E03_U3_Olivares_Perez> (Get-Content .\src\sesion.py -Raw) -replace 'options = dict\(run_location=str\(directory\), nproc=2\)', 'options = dict(run_location=str(directory), nproc=1, ram=512, additional_switches="-smp -db 128", start_timeout=120)' | Set-Content .\src\sesion.py -Encoding UTF8
+PS C:\Users\perez\Downloads\E03_U3_Olivares_Perez> Get-Content .\src\sesion.py
+"""Lanzador local. Se usa solo para controlar sesiones; no resuelve el modelo."""
+from contextlib import contextmanager
+from pathlib import Path
+import os
+import platform
+from importlib.metadata import version
+
+@contextmanager
+def sesion_mapdl(directory):
+    from ansys.mapdl.core import launch_mapdl
+    directory = Path(directory).resolve()
+    directory.mkdir(parents=True, exist_ok=True)
+    options = dict(run_location=str(directory), nproc=1, ram=512, additional_switches="-smp -db 128", start_timeout=120)
+    exe = os.environ.get("MAPDL_EXECUTABLE")
+    if exe:
+        options["exec_file"] = exe
+    mapdl = launch_mapdl(**options)
+    try:
+        mapdl.open_apdl_log(str(directory / "comandos.log"))
+        (directory / "versiones.txt").write_text(
+            f"Python={platform.python_version()}\n"
+            f"PyMAPDL={version('ansys-mapdl-core')}\n{mapdl}\n",
+            encoding="utf-8")
+        yield mapdl
+    finally:
+        mapdl.exit()
+
+PS C:\Users\perez\Downloads\E03_U3_Olivares_Perez> & .\.venv\Scripts\python.exe src/correr_estudio.py
+ERROR - pymapdl_global -  __init__ - _launch_mapdl_common - Configuration validation failed with the following errors:
+- Requested 512 MB RAM but only 451 MB available.
+Traceback (most recent call last):
+  File "C:\Users\perez\Downloads\E03_U3_Olivares_Perez\src\ejecutar_apdl_base.py", line 13, in <module>
+    with sesion_mapdl(run) as mapdl:
+         ^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\ANSYS Inc\ANSYS Student\v261\CEI\apex261\machines\win64\Python-3.12.11\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\perez\Downloads\E03_U3_Olivares_Perez\src\sesion.py", line 17, in sesion_mapdl
+    mapdl = launch_mapdl(**options)
+            ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\perez\Downloads\E03_U3_Olivares_Perez\.venv\Lib\site-packages\ansys\mapdl\core\launcher\__init__.py", line 739, in launch_mapdl
+    config, process_info = _launch_mapdl_common(
+                           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\perez\Downloads\E03_U3_Olivares_Perez\.venv\Lib\site-packages\ansys\mapdl\core\launcher\__init__.py", line 279, in _launch_mapdl_common
+    raise LaunchError(full_message)
+ansys.mapdl.core.launcher.errors.LaunchError: Configuration validation failed with the following errors:
+- Requested 512 MB RAM but only 451 MB available.
+ERROR - pymapdl_global -  __init__ - _launch_mapdl_common - Configuration validation failed with the following errors:
+- Requested 512 MB RAM but only 456 MB available.
+Registros: C:\Users\perez\Downloads\E03_U3_Olivares_Perez\salidas\convergencia_20261211_103902_484476
+3 casos fallaron. No interpretarlos como resultados validos.
+Malla para el barrido: sin justificar
+Sin malla justificada. Revisar salidas/verificacion.csv y los registros del último intento.
+PS C:\Users\perez\Downloads\E03_U3_Olivares_Perez> (Get-Content .\src\sesion.py -Raw).Replace('ram=512','ram=256').Replace('-db 128','-db 64') | Set-Content .\src\sesion.py -Encoding UTF8
+PS C:\Users\perez\Downloads\E03_U3_Olivares_Perez> Get-Content .\src\sesion.py
+"""Lanzador local. Se usa solo para controlar sesiones; no resuelve el modelo."""
+from contextlib import contextmanager
+from pathlib import Path
+import os
+import platform
+from importlib.metadata import version
+
+@contextmanager
+def sesion_mapdl(directory):
+    from ansys.mapdl.core import launch_mapdl
+    directory = Path(directory).resolve()
+    directory.mkdir(parents=True, exist_ok=True)
+    options = dict(run_location=str(directory), nproc=1, ram=256, additional_switches="-smp -db 64", start_timeout=120)
+    exe = os.environ.get("MAPDL_EXECUTABLE")
+    if exe:
+        options["exec_file"] = exe
+    mapdl = launch_mapdl(**options)
+    try:
+        mapdl.open_apdl_log(str(directory / "comandos.log"))
+        (directory / "versiones.txt").write_text(
+            f"Python={platform.python_version()}\n"
+            f"PyMAPDL={version('ansys-mapdl-core')}\n{mapdl}\n",
+            encoding="utf-8")
+        yield mapdl
+    finally:
+        mapdl.exit()
+
+
+PS C:\Users\perez\Downloads\E03_U3_Olivares_Perez> & .\.venv\Scripts\python.exe src/correr_estudio.py
+C:\Users\perez\Downloads\E03_U3_Olivares_Perez\salidas\apdl_20261211_104010_978564
+Registros: C:\Users\perez\Downloads\E03_U3_Olivares_Perez\salidas\convergencia_20261211_104027_134238
+Malla para el barrido: M2
+Registros: C:\Users\perez\Downloads\E03_U3_Olivares_Perez\salidas\parametrico_20261211_104046_709808
+Malla para el barrido: M2
+PS C:\Users\perez\Downloads\E03_U3_Olivares_Perez>

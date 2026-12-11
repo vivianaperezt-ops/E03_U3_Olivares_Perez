@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "C:\Users\perez\Downloads\E03_U3_Olivares_Perez\src\estudio.py", line 47, in main
+    raise RuntimeError(f"Inicio de MAPDL: {startup_error}")
+RuntimeError: Inicio de MAPDL: Configuration validation failed with the following errors:
+- Requested 512 MB RAM but only 456 MB available.

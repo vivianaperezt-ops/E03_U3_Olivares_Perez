@@ -1,0 +1,117 @@
+caso,prueba,valor,referencia,tolerancia,unidad,cumple,observacion
+M1,resultante de entrada,-40000.0,-40000.0,1e-05,N,sí,Integración discreta antes de resolver
+M2,resultante de entrada,-40000.0,-40000.0,1e-05,N,sí,Integración discreta antes de resolver
+M3,resultante de entrada,-40000.0,-40000.0,1e-05,N,sí,Integración discreta antes de resolver
+CONV_M1,equilibrio vertical,4.304056346882134e-09,0,0.1,%,sí,
+CONV_M1,discrepancia EB u_c_mm,2.64179770979622,0,,%,descriptivo,Referencia analítica -3.8296569 mm
+CONV_M1,discrepancia EB RAy_N,4.2228748498018834e-09,0,,%,descriptivo,Referencia analítica 20000 N
+CONV_M1,discrepancia EB RBy_N,4.385219654068351e-09,0,,%,descriptivo,Referencia analítica 20000 N
+CONV_M1,discrepancia EB sx_m_MPa,0.4523701667785715,0,,%,descriptivo,Referencia analítica 1.4705882 MPa
+CONV_M1,discrepancia EB sx_c_MPa,0.23703893025716855,0,,%,descriptivo,Referencia analítica -4.4117647 MPa
+CONV_M2,equilibrio vertical,1.1785741662606596e-08,0,0.1,%,sí,
+CONV_M2,discrepancia EB u_c_mm,3.1044709419538172,0,,%,descriptivo,Referencia analítica -3.8296569 mm
+CONV_M2,discrepancia EB RAy_N,1.225771484314464e-08,0,,%,descriptivo,Referencia analítica 20000 N
+CONV_M2,discrepancia EB RBy_N,1.1313786671962588e-08,0,,%,descriptivo,Referencia analítica 20000 N
+CONV_M2,discrepancia EB sx_m_MPa,0.3455381393432688,0,,%,descriptivo,Referencia analítica 1.4705882 MPa
+CONV_M2,discrepancia EB sx_c_MPa,0.13170655568441464,0,,%,descriptivo,Referencia analítica -4.4117647 MPa
+CONV_M3,equilibrio vertical,6.129823304945603e-08,0,0.1,%,sí,
+CONV_M3,discrepancia EB u_c_mm,3.5121810367765187,0,,%,descriptivo,Referencia analítica -3.8296569 mm
+CONV_M3,discrepancia EB RAy_N,4.7364810598082844e-08,0,,%,descriptivo,Referencia analítica 20000 N
+CONV_M3,discrepancia EB RBy_N,7.523167369072326e-08,0,,%,descriptivo,Referencia analítica 20000 N
+CONV_M3,discrepancia EB sx_m_MPa,0.3187997341156077,0,,%,descriptivo,Referencia analítica 1.4705882 MPa
+CONV_M3,discrepancia EB sx_c_MPa,0.10533968607585345,0,,%,descriptivo,Referencia analítica -4.4117647 MPa
+M1-M2,u_c_mm,0.4487421621299769,0,2,%,sí,Denominador: malla fina
+M1-M2,sx_m_MPa,0.10720245279602446,0,5,%,sí,Denominador: malla fina
+M1-M2,sx_c_MPa,0.10547128717232458,0,5,%,sí,Denominador: malla fina
+M2-M3,u_c_mm,0.39387644114835857,0,2,%,sí,Denominador: malla fina
+M2-M3,sx_m_MPa,0.026823919812703413,0,5,%,sí,Denominador: malla fina
+M2-M3,sx_c_MPa,0.026394673674951137,0,5,%,sí,Denominador: malla fina
+M1,APDL/PyMAPDL u_c_mm,0.0,0,0.0001,%,sí,
+M1,APDL/PyMAPDL RAy_N,0.0,0,0.0001,%,sí,
+M1,APDL/PyMAPDL RBy_N,0.0,0,0.0001,%,sí,
+M1,APDL/PyMAPDL sx_m_MPa,0.0,0,0.0001,%,sí,
+M1,APDL/PyMAPDL sx_c_MPa,0.0,0,0.0001,%,sí,
+P11,equilibrio vertical,1.0997791832778604e-08,0,0.1,%,sí,
+P11,discrepancia EB u_c_mm,2.8624067026187188,0,,%,descriptivo,Referencia analítica -3.3458244 mm
+P11,discrepancia EB RAy_N,1.0201256372965872e-08,0,,%,descriptivo,Referencia analítica 16000 N
+P11,discrepancia EB RBy_N,1.179431592390756e-08,0,,%,descriptivo,Referencia analítica 16000 N
+P11,discrepancia EB sx_m_MPa,0.33353504166006065,0,,%,descriptivo,Referencia analítica 1.1420414 MPa
+P11,discrepancia EB sx_c_MPa,0.11970199644565899,0,,%,descriptivo,Referencia analítica -3.4261242 MPa
+P12,equilibrio vertical,1.1785982678702567e-08,0,0.1,%,sí,
+P12,discrepancia EB u_c_mm,3.104470941953872,0,,%,descriptivo,Referencia analítica -3.0637255 mm
+P12,discrepancia EB RAy_N,1.2257612524990692e-08,0,,%,descriptivo,Referencia analítica 16000 N
+P12,discrepancia EB RBy_N,1.1314364201098215e-08,0,,%,descriptivo,Referencia analítica 16000 N
+P12,discrepancia EB sx_m_MPa,0.34554421901703214,0,,%,descriptivo,Referencia analítica 1.1764706 MPa
+P12,discrepancia EB sx_c_MPa,0.13170858224232695,0,,%,descriptivo,Referencia analítica -3.5294118 MPa
+P13,equilibrio vertical,9.161658454104327e-09,0,0.1,%,sí,
+P13,discrepancia EB u_c_mm,3.3010742220020757,0,,%,descriptivo,Referencia analítica -2.8631518 mm
+P13,discrepancia EB RAy_N,8.169888587872266e-09,0,,%,descriptivo,Referencia analítica 16000 N
+P13,discrepancia EB RBy_N,1.0153428320336388e-08,0,,%,descriptivo,Referencia analítica 16000 N
+P13,discrepancia EB sx_m_MPa,0.35685203969479035,0,,%,descriptivo,Referencia analítica 1.1994003 MPa
+P13,discrepancia EB sx_c_MPa,0.14301616450154314,0,,%,descriptivo,Referencia analítica -3.5982009 MPa
+P21,equilibrio vertical,1.0997937351930887e-08,0,0.1,%,sí,
+P21,discrepancia EB u_c_mm,2.8624067026187054,0,,%,descriptivo,Referencia analítica -4.1822805 mm
+P21,discrepancia EB RAy_N,1.0200856195297091e-08,0,,%,descriptivo,Referencia analítica 20000 N
+P21,discrepancia EB RBy_N,1.1795018508564681e-08,0,,%,descriptivo,Referencia analítica 20000 N
+P21,discrepancia EB sx_m_MPa,0.33353608548641006,0,,%,descriptivo,Referencia analítica 1.4275517 MPa
+P21,discrepancia EB sx_c_MPa,0.11969782114029764,0,,%,descriptivo,Referencia analítica -4.2826552 MPa
+P22,equilibrio vertical,1.1785741662606596e-08,0,0.1,%,sí,
+P22,discrepancia EB u_c_mm,3.1044709419538172,0,,%,descriptivo,Referencia analítica -3.8296569 mm
+P22,discrepancia EB RAy_N,1.225771484314464e-08,0,,%,descriptivo,Referencia analítica 20000 N
+P22,discrepancia EB RBy_N,1.1313786671962588e-08,0,,%,descriptivo,Referencia analítica 20000 N
+P22,discrepancia EB sx_m_MPa,0.3455381393432688,0,,%,descriptivo,Referencia analítica 1.4705882 MPa
+P22,discrepancia EB sx_c_MPa,0.13170655568441464,0,,%,descriptivo,Referencia analítica -4.4117647 MPa
+P23,equilibrio vertical,9.161267371382564e-09,0,0.1,%,sí,
+P23,discrepancia EB u_c_mm,3.30107422200206,0,,%,descriptivo,Referencia analítica -3.5789397 mm
+P23,discrepancia EB RAy_N,8.169790817191825e-09,0,,%,descriptivo,Referencia analítica 20000 N
+P23,discrepancia EB RBy_N,1.0152743925573304e-08,0,,%,descriptivo,Referencia analítica 20000 N
+P23,discrepancia EB sx_m_MPa,0.356854027509653,0,,%,descriptivo,Referencia analítica 1.4992504 MPa
+P23,discrepancia EB sx_c_MPa,0.14301947752636465,0,,%,descriptivo,Referencia analítica -4.4977511 MPa
+P31,equilibrio vertical,1.099859521976517e-08,0,0.1,%,sí,
+P31,discrepancia EB u_c_mm,2.8624067026187414,0,,%,descriptivo,Referencia analítica -5.0187366 mm
+P31,discrepancia EB RAy_N,1.0202575140283443e-08,0,,%,descriptivo,Referencia analítica 24000 N
+P31,discrepancia EB RBy_N,1.1794615299246896e-08,0,,%,descriptivo,Referencia analítica 24000 N
+P31,discrepancia EB sx_m_MPa,0.33353330194951714,0,,%,descriptivo,Referencia analítica 1.7130621 MPa
+P31,discrepancia EB sx_c_MPa,0.1196996768315751,0,,%,descriptivo,Referencia analítica -5.1391863 MPa
+P32,equilibrio vertical,1.1785944783089992e-08,0,0.1,%,sí,
+P32,discrepancia EB u_c_mm,3.1044709419538865,0,,%,descriptivo,Referencia analítica -4.5955882 mm
+P32,discrepancia EB RAy_N,1.2257472311224168e-08,0,,%,descriptivo,Referencia analítica 24000 N
+P32,discrepancia EB RBy_N,1.1314417254955819e-08,0,,%,descriptivo,Referencia analítica 24000 N
+P32,discrepancia EB sx_m_MPa,0.3455408414204886,0,,%,descriptivo,Referencia analítica 1.7647059 MPa
+P32,discrepancia EB sx_c_MPa,0.13170745637681452,0,,%,descriptivo,Referencia analítica -5.2941176 MPa
+P33,equilibrio vertical,9.161188548508411e-09,0,0.1,%,sí,
+P33,discrepancia EB u_c_mm,3.30107422200206,0,,%,descriptivo,Referencia analítica -4.2947276 mm
+P33,discrepancia EB RAy_N,8.169248152019766e-09,0,,%,descriptivo,Referencia analítica 24000 N
+P33,discrepancia EB RBy_N,1.0153144103242084e-08,0,,%,descriptivo,Referencia analítica 24000 N
+P33,discrepancia EB sx_m_MPa,0.35685203969474727,0,,%,descriptivo,Referencia analítica 1.7991004 MPa
+P33,discrepancia EB sx_c_MPa,0.14301947752636135,0,,%,descriptivo,Referencia analítica -5.3973013 MPa
+P11,linealidad u_c_mm,0.0,0,0.001,%,sí,
+P11,linealidad RAy_N,4.0927261583956696e-13,0,0.001,%,sí,
+P11,linealidad RBy_N,6.934897101836549e-13,0,0.001,%,sí,
+P11,linealidad sx_m_MPa,1.047319526290998e-06,0,0.001,%,sí,
+P11,linealidad sx_c_MPa,4.180309115814154e-06,0,0.001,%,sí,
+P31,linealidad u_c_mm,3.440956057573498e-14,0,0.001,%,sí,
+P31,linealidad RAy_N,1.7128816885137436e-12,0,0.001,%,sí,
+P31,linealidad RBy_N,4.092726158460915e-13,0,0.001,%,sí,
+P31,linealidad sx_m_MPa,2.792852083114559e-06,0,0.001,%,sí,
+P31,linealidad sx_c_MPa,1.8579151510486134e-06,0,0.001,%,sí,
+P12,linealidad u_c_mm,5.62345034199983e-14,0,0.001,%,sí,
+P12,linealidad RAy_N,1.023181539619963e-13,0,0.001,%,sí,
+P12,linealidad RBy_N,5.798028724458394e-13,0,0.001,%,sí,
+P12,linealidad sx_m_MPa,6.100754195849329e-06,0,0.001,%,sí,
+P12,linealidad sx_c_MPa,2.0292305570699045e-06,0,0.001,%,sí,
+P32,linealidad u_c_mm,7.497933789333108e-14,0,0.001,%,sí,
+P32,linealidad RAy_N,2.4253192050250973e-13,0,0.001,%,sí,
+P32,linealidad RBy_N,6.214880462818149e-13,0,0.001,%,sí,
+P32,linealidad sx_m_MPa,2.711446313475087e-06,0,0.001,%,sí,
+P32,linealidad sx_c_MPa,9.018802419870148e-07,0,0.001,%,sí,
+P13,linealidad u_c_mm,0.0,0,0.001,%,sí,
+P13,linealidad RAy_N,1.023181539578136e-13,0,0.001,%,sí,
+P13,linealidad RBy_N,6.934897101722659e-13,0,0.001,%,sí,
+P13,linealidad sx_m_MPa,1.9949338792353273e-06,0,0.001,%,sí,
+P13,linealidad sx_c_MPa,3.3177698959361565e-06,0,0.001,%,sí,
+P33,linealidad u_c_mm,0.0,0,0.001,%,sí,
+P33,linealidad RAy_N,5.456968211083393e-13,0,0.001,%,sí,
+P33,linealidad RBy_N,3.9411437080828237e-13,0,0.001,%,sí,
+P33,linealidad sx_m_MPa,1.994933910200777e-06,0,0.001,%,sí,
+P33,linealidad sx_c_MPa,0.0,0,0.001,%,sí,

@@ -1,0 +1,7 @@
+caso,malla,nx,nym,nyc,q_N_mm,Ec_MPa,estado,error,nelem,nnodos,u_c_mm,RAy_N,RBy_N,sx_m_MPa,sx_c_MPa,log
+CONV_M1,M1,40,6,2,8.0,30000.0,fallo,"RuntimeError: Inicio de MAPDL: Configuration validation failed with the following errors:
+- Requested 512 MB RAM but only 456 MB available.",,,,,,,,CONV_M1.out
+CONV_M2,M2,80,12,4,8.0,30000.0,fallo,"RuntimeError: Inicio de MAPDL: Configuration validation failed with the following errors:
+- Requested 512 MB RAM but only 456 MB available.",,,,,,,,CONV_M2.out
+CONV_M3,M3,160,24,8,8.0,30000.0,fallo,"RuntimeError: Inicio de MAPDL: Configuration validation failed with the following errors:
+- Requested 512 MB RAM but only 456 MB available.",,,,,,,,CONV_M3.out
