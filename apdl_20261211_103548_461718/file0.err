@@ -1,0 +1,11 @@
+/COM,ANSYS RELEASE 2026 R1           BUILD 26.1      UP20260202       10:35:54
+
+ *** FATAL ***                           ELAPSED TIME =       6.062   TIME= 10:35:56
+ The memory (-m) size requested [2304 mb] is not currently available.    
+ Re-enter the MAPDL command line with less memory requested.             
+
+ ************************************************************************
+ The above error is non-recoverable by ANSYS                             
+  ANSYS run terminated by the indicated error                            
+  Current data base saved if possible.                                   
+ ************************************************************************

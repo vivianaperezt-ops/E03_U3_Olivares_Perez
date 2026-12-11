@@ -1,0 +1,37 @@
+Traceback (most recent call last):
+  File "C:\Users\perez\Downloads\E03_U3_Olivares_Perez\.venv\Lib\site-packages\ansys\mapdl\core\launcher\__init__.py", line 793, in launch_mapdl
+    return create_grpc_client(config, process_info)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\perez\Downloads\E03_U3_Olivares_Perez\.venv\Lib\site-packages\ansys\mapdl\core\launcher\connection.py", line 101, in create_grpc_client
+    client = MapdlGrpc(
+             ^^^^^^^^^^
+  File "C:\Users\perez\Downloads\E03_U3_Olivares_Perez\.venv\Lib\site-packages\ansys\mapdl\core\mapdl_grpc.py", line 516, in __init__
+    self.reconnect_to_mapdl()
+  File "C:\Users\perez\Downloads\E03_U3_Olivares_Perez\.venv\Lib\site-packages\ansys\mapdl\core\mapdl_grpc.py", line 704, in reconnect_to_mapdl
+    self._connect_to_mapdl(timeout)
+  File "C:\Users\perez\Downloads\E03_U3_Olivares_Perez\.venv\Lib\site-packages\ansys\mapdl\core\mapdl_grpc.py", line 685, in _connect_to_mapdl
+    raise err  # Raise original error if we couldn't catch it in post-mortem analysis
+    ^^^^^^^^^
+  File "C:\Users\perez\Downloads\E03_U3_Olivares_Perez\.venv\Lib\site-packages\ansys\mapdl\core\mapdl_grpc.py", line 678, in _connect_to_mapdl
+    self._multi_connect(timeout=timeout)
+  File "C:\Users\perez\Downloads\E03_U3_Olivares_Perez\.venv\Lib\site-packages\ansys\mapdl\core\mapdl_grpc.py", line 941, in _multi_connect
+    raise MapdlConnectionError(
+ansys.mapdl.core.errors.MapdlConnectionError: [91m[1mUnable to connect to MAPDL gRPC instance at dns:///127.0.0.1:50052.[0m
+Reached either maximum amount of connection attempts (5) or timeout (45 s). The MAPDL process has died PID: 16636.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\perez\Downloads\E03_U3_Olivares_Perez\src\ejecutar_apdl_base.py", line 13, in <module>
+    with sesion_mapdl(run) as mapdl:
+         ^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\ANSYS Inc\ANSYS Student\v261\CEI\apex261\machines\win64\Python-3.12.11\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\perez\Downloads\E03_U3_Olivares_Perez\src\sesion.py", line 17, in sesion_mapdl
+    mapdl = launch_mapdl(**options)
+            ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\perez\Downloads\E03_U3_Olivares_Perez\.venv\Lib\site-packages\ansys\mapdl\core\launcher\__init__.py", line 796, in launch_mapdl
+    raise LaunchError(f"Failed to create MAPDL client: {e}") from e
+ansys.mapdl.core.launcher.errors.LaunchError: Failed to create MAPDL client: [91m[1mUnable to connect to MAPDL gRPC instance at dns:///127.0.0.1:50052.[0m
+Reached either maximum amount of connection attempts (5) or timeout (45 s). The MAPDL process has died PID: 16636.

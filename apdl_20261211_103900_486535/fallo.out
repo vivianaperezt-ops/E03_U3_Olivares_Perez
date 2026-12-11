@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "C:\Users\perez\Downloads\E03_U3_Olivares_Perez\src\ejecutar_apdl_base.py", line 13, in <module>
+    with sesion_mapdl(run) as mapdl:
+         ^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\ANSYS Inc\ANSYS Student\v261\CEI\apex261\machines\win64\Python-3.12.11\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\perez\Downloads\E03_U3_Olivares_Perez\src\sesion.py", line 17, in sesion_mapdl
+    mapdl = launch_mapdl(**options)
+            ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\perez\Downloads\E03_U3_Olivares_Perez\.venv\Lib\site-packages\ansys\mapdl\core\launcher\__init__.py", line 739, in launch_mapdl
+    config, process_info = _launch_mapdl_common(
+                           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\perez\Downloads\E03_U3_Olivares_Perez\.venv\Lib\site-packages\ansys\mapdl\core\launcher\__init__.py", line 279, in _launch_mapdl_common
+    raise LaunchError(full_message)
+ansys.mapdl.core.launcher.errors.LaunchError: Configuration validation failed with the following errors:
+- Requested 512 MB RAM but only 451 MB available.
